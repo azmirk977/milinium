@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MILENNIUM Enterprises - Container Solutions</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+/* === GENERAL STYLES === */
+body {
+    font-family: 'Inter', sans-serif;
+}
+.fade-in { opacity:0; animation:fadeIn 1s forwards;}
+.fade-in.delay-1 { animation-delay:0.5s;}
+.fade-in.delay-2 { animation-delay:1s;}
+@keyframes fadeIn { to { opacity:1; } }
+
+/* === BEFORE & AFTER SECTION === */
+#before-after{
+    padding: 60px 0;
+    background: #f3f3f3;
+    text-align: center;
+}
+.before-after-wrapper{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+.before-container, .after-container{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 45%;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.before-container img, .after-container img{
+    width: 100%;
+    border-radius: 10px;
+    cursor:pointer;
+}
+
+/* === GALLERY === */
+.gallery-img { cursor:pointer; transition: transform 0.3s; }
+.gallery-img:hover { transform: scale(1.05); }
+</style>
+<script>
+function toggleMenu() {
+    document.getElementById('mobile-menu').classList.toggle('hidden');
+}
+</script>
+</head>
+<body class="text-gray-800 bg-gray-100">
+
+<!-- HEADER -->
+<header class="sticky top-0 z-50 bg-gray-900 text-white shadow-md">
+<nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+    <a href="#hero" class="text-2xl font-bold text-yellow-500">MILENNIUM <span class="text-white">Enterprises</span></a>
+    <div class="hidden md:flex space-x-6 font-medium">
+        <a href="#services" class="hover:text-yellow-500 transition">Services</a>
+        <a href="#about" class="hover:text-yellow-500 transition">About</a>
+        <a href="#yard" class="hover:text-yellow-500 transition">Yard</a>
+        <a href="#clients" class="hover:text-yellow-500 transition">Clients</a>
+        <a href="#contact" class="hover:text-yellow-500 transition">Contact</a>
+    </div>
+    <button onclick="toggleMenu()" class="md:hidden p-2 rounded-lg hover:bg-gray-700 transition">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/>
+        </svg>
+    </button>
+</nav>
+<div id="mobile-menu" class="hidden md:hidden bg-gray-800">
+    <a href="#services" onclick="toggleMenu()" class="block px-4 py-2 text-white hover:bg-gray-700">Services</a>
+    <a href="#about" onclick="toggleMenu()" class="block px-4 py-2 text-white hover:bg-gray-700">About</a>
+    <a href="#yard" onclick="toggleMenu()" class="block px-4 py-2 text-white hover:bg-gray-700">Yard</a>
+    <a href="#clients" onclick="toggleMenu()" class="block px-4 py-2 text-white hover:bg-gray-700">Clients</a>
+    <a href="#contact" onclick="toggleMenu()" class="block px-4 py-2 text-white hover:bg-gray-700">Contact</a>
+</div>
+</header>
+
+<!-- HERO SECTION -->
+<section id="hero" class="relative h-screen flex items-center justify-center text-center text-white">
+    <div class="absolute inset-0 bg-black opacity-60"></div>
+    <img src="hero.jpg" alt="Hero Image" class="absolute inset-0 w-full h-full object-cover -z-10">
+    <div class="relative max-w-4xl px-4">
+        <h1 class="text-5xl md:text-6xl font-extrabold mb-6 fade-in">Storage & Repairs of ALL Types of ISO Marine Containers</h1>
+        <p class="text-lg md:text-xl mb-8 fade-in delay-1">MILENNIUM Enterprises provides container sales, repairs, surveys, and secure storage across Mundra-Kandla.</p>
+        <a href="#contact" class="inline-block px-8 py-4 bg-yellow-500 text-gray-900 font-bold rounded-full hover:bg-yellow-600 shadow-lg transform hover:scale-105 fade-in delay-2">Request a Quote</a>
+    </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section id="services" class="py-20 bg-gray-100">
+<div class="max-w-7xl mx-auto px-4">
+<h2 class="text-4xl font-bold text-gray-900 text-center mb-12 fade-in">Our Services</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1 fade-in">
+<div class="w-12 h-12 flex items-center justify-center rounded-full bg-yellow-500 text-white mb-4">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7h18M3 12h18M3 17h18"/></svg></div>
+<h3 class="text-xl font-semibold mb-2">Container Survey</h3>
+<p>Professional IICL-certified container survey for accurate damage reporting and compliance.</p>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1 fade-in delay-1">
+<div class="w-12 h-12 flex items-center justify-center rounded-full bg-yellow-500 text-white mb-4">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6M12 9v6"/></svg></div>
+<h3 class="text-xl font-semibold mb-2">Container Repair</h3>
+<p>High-quality repairs with marine-grade plywood and certified materials to meet IICL standards.</p>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1 fade-in delay-2">
+<div class="w-12 h-12 flex items-center justify-center rounded-full bg-yellow-500 text-white mb-4">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg></div>
+<h3 class="text-xl font-semibold mb-2">Container Storage</h3>
+<p>Secure storage yard with 4000 TEUs capacity, 24x7 operation, and efficient container management.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="fade-in">
+<h2 class="text-4xl font-bold mb-4">About MILENNIUM Enterprises</h2>
+<p class="mb-4">Established in 2017, MILENNIUM Enterprises has over 20 years of container repair and survey experience. Our company is committed to loyalty, quality, and IICL standard compliance in every container repair and survey process.</p>
+<p>We ensure accurate reporting, timely damage estimations within 24 hours, and professional service delivery across all CFSs in Mundra.</p>
+</div>
+<div class="bg-gray-100 p-6 rounded-xl shadow-xl flex items-center justify-center h-full min-h-64 fade-in delay-1">
+<p class="text-gray-400 italic">[Placeholder for Container Yard / Team Photo]</p>
+</div>
+</div>
+</section>
+
+<!-- YARD & INFRASTRUCTURE -->
+<section id="yard" class="py-20 bg-gray-100">
+<div class="max-w-7xl mx-auto px-4">
+<h2 class="text-4xl font-bold text-gray-900 text-center mb-12 fade-in">Yard & Infrastructure</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-white p-6 rounded-xl shadow-lg fade-in">
+<h3 class="text-2xl font-semibold mb-4">Yard Information</h3>
+<ul class="space-y-2 text-gray-700">
+<li><strong>Location:</strong> Survey No-46/1-2, Pragpar-Adani Port Highway, Vill-Dhrub, Mundra, Kutch, Gujarat</li>
+<li><strong>Land Area:</strong> 16 acres</li>
+<li><strong>Storing Capacity:</strong> 4000 TEUs</li>
+<li><strong>Repair Bays:</strong> 3 bays (35-40 TEUs each)</li>
+<li><strong>Equipment:</strong> Forklift-1, Side Stacker-1, Hydra-2, Generator-Yes</li>
+<li><strong>Operating Hours:</strong> 24x7</li>
+</ul>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-lg fade-in delay-1">
+<h3 class="text-2xl font-semibold mb-4">Security & Compliance</h3>
+<ul class="space-y-2 text-gray-700">
+<li><strong>Security Guards:</strong> 6</li>
+<li><strong>Perimeter Fencing:</strong> Yes</li>
+<li><strong>CCTV:</strong> Yes</li>
+<li><strong>IICL Compliance:</strong> Yes</li>
+<li><strong>Inspection Area:</strong> Open & Shaded</li>
+<li><strong>Current Space Utilization:</strong> 80%</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CLIENTS -->
+<section id="clients" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4">
+<h2 class="text-4xl font-bold text-gray-900 text-center mb-12 fade-in">Clients & Accreditation</h2>
+<p class="text-center text-gray-700 mb-8 fade-in delay-1">We serve 20+ clients with quality container survey, repair, and storage services, maintaining strict compliance with IICL standards.</p>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 fade-in delay-2">
+<div class="bg-gray-100 p-4 rounded-lg shadow hover:shadow-xl transition">Client 1</div>
+<div class="bg-gray-100 p-4 rounded-lg shadow hover:shadow-xl transition">Client 2</div>
+<div class="bg-gray-100 p-4 rounded-lg shadow hover:shadow-xl transition">Client 3</div>
+<div class="bg-gray-100 p-4 rounded-lg shadow hover:shadow-xl transition">Client 4</div>
+</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="bg-white py-20">
+<div class="max-w-6xl mx-auto px-6 text-center">
+<h2 class="text-4xl font-bold mb-8 text-gray-800">Our Work & Yard</h2>
+<p class="text-gray-600 mb-10 text-lg">From inspection to repair and storage — here’s a glimpse of Millennium Enterprises operations.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+<img src="gallery/container1.jpg" class="gallery-img rounded-lg shadow" onclick="openLightbox(this)">
+<img src="gallery/container2.jpg" class="gallery-img rounded-lg shadow" onclick="openLightbox(this)">
+<img src="gallery/yard.jpg" class="gallery-img rounded-lg shadow" onclick="openLightbox(this)">
+</div>
+</div>
+</section>
+
+<!-- BEFORE & AFTER -->
+<section id="before-after">
+<div class="before-after-wrapper">
+<div class="before-container">
+<img src="before-after/before.jpg" alt="Before Repair" onclick="openLightbox(this)">
+</div>
+<div class="after-container">
+<img src="before-after/after.jpg" alt="After Repair" onclick="openLightbox(this)">
+</div>
+</div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="fixed inset-0 bg-black bg-opacity-80 hidden items-center justify-center z-50">
+<img id="lightbox-img" class="max-w-3xl rounded-lg shadow-lg">
+</div>
+
+<!-- CONTACT -->
+<section id="contact" class="bg-gray-100 py-20">
+<div class="max-w-6xl mx-auto px-6 text-center">
+<h2 class="text-4xl font-bold mb-8 text-gray-800">Contact Us</h2>
+<p class="text-lg text-gray-600 mb-10">
+We operate 24x7 — reach out for storage, survey, repair, or customized container solutions.
+</p>
+<div class="grid md:grid-cols-2 gap-10">
+
+<div class="bg-white p-8 shadow-lg rounded-lg">
+<h3 class="text-2xl font-bold text-gray-800 mb-4">Millennium Enterprises</h3>
+<p class="text-gray-700 mb-2"><strong>Director:</strong> Irfan Khan</p>
+<p class="text-gray-700 mb-2"><strong>Operating Hours:</strong> 24x7</p>
+<div class="mt-4 text-left">
+<p class="font-semibold text-gray-800 mb-1">📞 Phone Numbers</p>
+<p class="text-gray-700">➡ Operations Dept: <strong><a href="tel:+918652060418" class="text-blue-600 hover:underline">+91 8652060418</a></strong></p>
+<p class="text-gray-700">➡ Documentation Dept: <strong><a href="tel:+918652060418" class="text-blue-600 hover:underline">+91 8652060418</a></strong></p>
+</div>
+<div class="mt-4 text-left">
+<p class="font-semibold text-gray-800 mb-1">📧 Email</p>
+<p><a href="mailto:dostienterprises801@gmail.com" class="text-blue-600 hover:underline">dostienterprises801@gmail.com</a></p>
+</div>
+<div class="mt-6 space-y-3">
+<a href="tel:+918652060418" class="block bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
+📞 Call Now
+</a>
+<a href="https://wa.me/918652060418?text=Hello%20I%20am%20interested%20in%20container%20services" target="_blank" class="block bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition">
+💬 Chat on WhatsApp
+</a>
+</div>
+</div>
+
+<div class="bg-white p-8 shadow-lg rounded-lg">
+<h3 class="text-2xl font-semibold text-gray-800 mb-6">Send Us a Message</h3>
+<form id="contact-form">
+<input type="text" placeholder="Full Name" class="w-full mb-4 p-3 border rounded" required>
+<input type="email" placeholder="Email" class="w-full mb-4 p-3 border rounded" required>
+<input type="text" placeholder="Phone" class="w-full mb-4 p-3 border rounded">
+<textarea placeholder="Message" rows="4" class="w-full mb-4 p-3 border rounded"></textarea>
+<button type="submit" class="w-full bg-yellow-500 text-gray-900 font-bold py-3 rounded hover:bg-yellow-600 transition-all">
+Send Message
+</button>
+<p id="contact-message" class="mt-4 text-green-600 hidden"></p>
+</form>
+</div>
+</div>
+
+<div class="mt-16">
+<h3 class="text-2xl font-bold text-gray-800 mb-6">📍 Our Location</h3>
+<iframe 
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.136885049451!2d70.01747481500492!3d22.839899985046933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395127f87c6d0001%3A0x7d7e08e17e3f6c0!2sMundra%2C%20Gujarat%20394750!5e0!3m2!1sen!2sin!4v1701234567890!5m2!1sen!2sin" 
+width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" class="rounded-lg border shadow">
+</iframe>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-800 text-white py-10">
+<div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8">
+<div>
+<h3 class="text-lg font-bold mb-4 text-yellow-500">MILENNIUM Enterprises</h3>
+<p class="text-sm">Storage, Repairs, Survey of ISO Marine Containers.</p>
+</div>
+<div>
+<h3 class="text-lg font-semibold mb-4">Links</h3>
+<ul class="space-y-2 text-sm">
+<li><a href="#services" class="hover:text-yellow-500 transition">Services</a></li>
+<li><a href="#about" class="hover:text-yellow-500 transition">About</a></li>
+<li><a href="#contact" class="hover:text-yellow-500 transition">Contact</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-semibold mb-4">Clients</h3>
+<ul class="space-y-2 text-sm">
+<li>Client 1</li>
+<li>Client 2</li>
+<li>Client 3</li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-semibold mb-4">Contact</h3>
+<p class="text-sm">Phone: +91 8652060418</p>
+<p class="text-sm">Email: dostienterprises801@gmail.com</p>
+</div>
+</div>
+<div class="mt-8 pt-6 border-t border-gray-700 text-center text-sm text-gray-400">
+&copy; 2025 MILENNIUM Enterprises. All rights reserved.
+</div>
+</footer>
+
+<script>
+// CONTACT FORM
+document.getElementById('contact-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    const msg = document.getElementById('contact-message');
+    msg.textContent = "Thank you! Your request has been received. We will contact you shortly.";
+    msg.classList.remove('hidden');
+    setTimeout(() => { this.reset(); }, 3000);
+});
+
+// LIGHTBOX
+function openLightbox(img) {
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    lightboxImg.src = img.src;
+    lightbox.classList.remove('hidden');
+}
+document.getElementById('lightbox').addEventListener('click', function(){
+    this.classList.add('hidden');
+});
+
+// GOOGLE FONT
+const link = document.createElement('link');
+link.href = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap';
+link.rel = 'stylesheet';
+document.head.appendChild(link);
+</script>
+
+</body>
+</html>
